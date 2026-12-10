@@ -1,1 +1,7 @@
-{"version": "0.7.29"}
+{
+  "version": "0.7.30",
+  "sha256": {
+    "win-x64": "99e58255a7eddf4b3dbfc0ec8161d7a12c16fb1b4e41274b362c7d608b346567",
+    "win-arm64": "359c9192b3ccea17c64fc35d7738753b20d2feedf520a312b28359815eb1e57d"
+  }
+}
