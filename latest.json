@@ -1,7 +1,7 @@
 {
-  "version": "0.7.37",
+  "version": "0.7.40",
   "sha256": {
-    "win-x64": "a7b10fd9d771e37b0cde21b163b1538235b6ea1c5d607be2c7b9168c7081ba68",
-    "win-arm64": "d66ad0c7d575019171ee4064831687ea7669f5a928f4356cc315acb711c30dcd"
+    "win-x64": "dceae5981ff7ba5a64b4982841760e4954cbe4efc232c4249629064ac707d50a",
+    "win-arm64": "8ccf8e461f3ac99f9d9d9db06f9ff204e939e56b55d05caa93faffb9589fdadd"
   }
 }
